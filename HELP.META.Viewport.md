@@ -21,9 +21,9 @@ user-scalable //缩放功能
 -- 关于user-scalable在安卓上无效的问题
 
 initial-scale  //初始缩放比例  
-minimum-scale  //最小缩放比例
-maximum-scale  //最大缩放比例
->设定值：
+minimum-scale  //最小缩放比例  
+maximum-scale  //最大缩放比例  
+设定值：
 - float_value（ 0.0 - 10.0 ）
 - 1 //按照width真实宽度显示
 
